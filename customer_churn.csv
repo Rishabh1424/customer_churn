@@ -1,0 +1,21 @@
+CustomerID,Gender,SeniorCitizen,Tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,InternetService,Churn
+1001,Male,0,12,45.50,546.00,Month-to-month,Electronic check,Fiber optic,Yes
+1002,Female,1,24,75.20,1804.80,One year,Credit card,DSL,No
+1003,Male,0,36,65.00,2340.00,Two year,Bank transfer,Fiber optic,No
+1004,Female,0,6,55.30,331.80,Month-to-month,Mailed check,DSL,Yes
+1005,Male,1,48,85.00,4080.00,Two year,Credit card,Fiber optic,No
+1006,Female,0,18,60.50,1089.00,One year,Electronic check,DSL,No
+1007,Male,0,8,70.00,560.00,Month-to-month,Bank transfer,Fiber optic,Yes
+1008,Female,1,60,95.00,5700.00,Two year,Credit card,Fiber optic,No
+1009,Male,0,30,50.00,1500.00,One year,Mailed check,DSL,No
+1010,Female,0,3,40.00,120.00,Month-to-month,Electronic check,Fiber optic,Yes
+1011,Male,1,15,68.50,1027.50,One year,Credit card,DSL,No
+1012,Female,0,42,89.90,3775.80,Two year,Bank transfer,Fiber optic,No
+1013,Male,0,10,58.00,580.00,Month-to-month,Mailed check,DSL,Yes
+1014,Female,1,55,99.00,5445.00,Two year,Credit card,Fiber optic,No
+1015,Male,0,21,72.00,1512.00,One year,Electronic check,DSL,No
+1016,Female,0,14,66.50,931.00,Month-to-month,Bank transfer,Fiber optic,Yes
+1017,Male,1,39,78.00,3042.00,Two year,Credit card,DSL,No
+1018,Female,0,27,59.90,1617.30,One year,Mailed check,Fiber optic,No
+1019,Male,0,5,42.00,210.00,Month-to-month,Electronic check,DSL,Yes
+1020,Female,1,72,105.00,7560.00,Two year,Credit card,Fiber optic,No
